@@ -1,0 +1,8 @@
+{
+  // The same pages as GitHub Pages serves, on the site's own domain.
+  "name": "danchuk-site",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": ".", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "danchuk.daehun.dev", "custom_domain": true }],
+  "workers_dev": false
+}
